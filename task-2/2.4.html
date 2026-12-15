@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Frames</title>
+</head>
+
+<frameset rows="33%,34%,33%">
+
+    <frame srcdoc="
+        <html>
+        <body>
+            <h2>First Frame - Image</h2>
+            <img src='image.jpg' width='150' height='100'>
+        </body>
+        </html>
+    " noresize>
+
+    <frame srcdoc="
+        <html>
+        <body>
+            <h2>Second Frame - Paragraph</h2>
+            <p>
+                HTML stands for HyperText Markup Language.
+                It is used to create and design web pages.
+                HTML provides different tags to display
+                text, images, links, tables and forms.
+            </p>
+        </body>
+        </html>
+    " noresize>
+
+    <frame srcdoc="
+        <html>
+        <body>
+            <h2>Third Frame - Hyperlink</h2>
+            <a href='https://www.google.com' target='_blank'>
+                Visit Google
+            </a>
+        </body>
+        </html>
+    " noresize>
+
+</frameset>
+</html>
